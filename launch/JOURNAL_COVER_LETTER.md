@@ -12,6 +12,8 @@ Horizontal pleiotropy remains the central threat to causal inference in two-samp
 
 Auditing 30 published GWAS benchmark pairs from five canonical MR packages (including three-sample cardiovascular cohorts and ophthalmology age-related macular degeneration across 148 variants) shows that all four primary unrestricted `LDL -> CAD/CHD` cohorts remain strongly positive across fixed-design LCB, random-effects LCB, `r_2D`, and Farkas floors ($M^*_0 = 2.19$–$3.94$ SE), while all five `HDL -> CAD/CHD` cohorts, `Calcium -> Fasting Glucose`, and univariable `HDL-C -> AMD` yield `0.000` on `LCB_FE`, `LCB_RE`, `r_box,LCB`, and `r_2D`. All data are public summary statistics (zero individual-level PHI). We confirm this work is original, unpublished elsewhere, and free of competing financial interests.
 
+An open preprint archive and full Lean 4 / code reproducibility package are available on Zenodo (https://doi.org/10.5281/zenodo.25349530) and GitHub (https://github.com/hamiltoneyeinc/pleiobound).
+
 Sincerely,
 
 Christopher Hamilton, O.D.

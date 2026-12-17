@@ -46,5 +46,7 @@
       "auto_post": false,
       "draft_path": "/root/publication-kits/20261217-mega-breakthroughs/pleiobound/launch/draft_domain_community.md"
     }
-  ]
+  ],
+  "live_doi": "10.5281/zenodo.25349530",
+  "live_repo_url": "https://github.com/hamiltoneyeinc/pleiobound"
 }

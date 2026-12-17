@@ -17,4 +17,4 @@ Sharing a staged preprint and open-source Lean 4.33.1 + Python package (`PleioBo
   - Reconciled 2.7M-draw finite-sample calibration (`exact LCB >= 97.48%` across 24 defined cells; `joint pivot >= 95.00%` across 27 cells; random-effects `t`-pivot stress tests restoring `97.5%–98.4%` coverage under overdispersion).
   - Across 30 real published GWAS pairs, all 4 primary unrestricted `LDL -> CAD/CHD` cohorts remain positive across `LCB_FE`, `LCB_RE`, `r_2D`, and Farkas floors (`2.19–3.94 SE`), while all 5 `HDL -> CAD/CHD` cohorts, `Calcium -> Glucose`, and univariable `HDL-C -> AMD` yield `0.000` on `LCB_FE`, `LCB_RE`, `r_box,LCB`, and `r_2D`.
 
-Paper + Lean 4 source + `pleiobound` CLI: [REPO_URL_PLACEHOLDER] | Zenodo DOI: [DOI_PLACEHOLDER]
+Paper + Lean 4 source + `pleiobound` CLI: https://github.com/hamiltoneyeinc/pleiobound | Zenodo DOI: https://doi.org/10.5281/zenodo.25349530

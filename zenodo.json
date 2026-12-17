@@ -23,5 +23,12 @@
     "Genetic Epidemiology"
   ],
   "license": "MIT",
-  "access_right": "open"
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hamiltoneyeinc/pleiobound",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
 }

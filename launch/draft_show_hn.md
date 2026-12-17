@@ -17,4 +17,4 @@ Across 30 published GWAS pairs, all 4 primary unrestricted `LDL -> CAD/CHD` coho
 
 Everything passes `leanchecker` (exit 0) and an independent 299-check second-implementation verifier across all 30 pairs (0 discrepancies).
 
-Repo + Paper + CLI (MIT): [REPO_URL_PLACEHOLDER] | Zenodo DOI: [DOI_PLACEHOLDER]
+Repo + Paper + CLI (MIT): https://github.com/hamiltoneyeinc/pleiobound | Zenodo DOI: https://doi.org/10.5281/zenodo.25349530

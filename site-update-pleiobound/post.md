@@ -18,5 +18,5 @@ We formalize pleiotropy sensitivity bounds for two-sample Mendelian randomizatio
 
 ## Downloads (Backfill URLs After Owner Approval)
 
-- Preprint PDF: `[DOI_PLACEHOLDER]`
-- GitHub Repository & `pleiobound` CLI (MIT): `[REPO_URL_PLACEHOLDER]`
+- Preprint PDF: `https://doi.org/10.5281/zenodo.25349530`
+- GitHub Repository & `pleiobound` CLI (MIT): `https://github.com/hamiltoneyeinc/pleiobound`

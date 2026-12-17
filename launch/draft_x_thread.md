@@ -36,4 +36,4 @@ Across 30 published GWAS pairs:
 **Tweet 6/6**
 29 Lean 4.33.1 theorems (`leanchecker` exit 0), independent 299-check second-implementation verifier across all 30 GWAS pairs (0 discrepancies), and `pleiobound` CLI (MIT).
 
-Paper + Lean 4 proofs + CLI: [REPO_URL_PLACEHOLDER] | DOI: [DOI_PLACEHOLDER]
+Paper + Lean 4 proofs + CLI: https://github.com/hamiltoneyeinc/pleiobound | DOI: https://doi.org/10.5281/zenodo.25349530

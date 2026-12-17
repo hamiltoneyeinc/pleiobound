@@ -2,7 +2,8 @@
 
 **Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization**
 
-**Author:** Christopher Hamilton, O.D. (ORCID `0009-0007-5367-8615`)
+**Author:** Christopher Hamilton, O.D. (ORCID `0009-0007-5367-8615`)  
+**Zenodo DOI:** [10.5281/zenodo.25349530](https://doi.org/10.5281/zenodo.25349530) | **Repository:** [https://github.com/hamiltoneyeinc/pleiobound](https://github.com/hamiltoneyeinc/pleiobound)
 
 ## Key Verified Results
 
