@@ -1,0 +1,31 @@
+import PleioBound
+
+#print axioms PleioBound.cauchy_schwarz_sq
+#print axioms PleioBound.cauchy_schwarz
+#print axioms PleioBound.pythagorean_rhoSq
+#print axioms PleioBound.mirror_ball_normSq_le
+#print axioms PleioBound.mirror_ball_attained
+#print axioms PleioBound.ratio_antitone_denom
+#print axioms PleioBound.latent_confidence_bound_sq
+#print axioms PleioBound.latent_confidence_bound_sqrt
+#print axioms PleioBound.i2gx_attenuation
+#print axioms PleioBound.zScore_le
+#print axioms PleioBound.noise_indep_norm_budget
+#print axioms PleioBound.zero_heterogeneity_zScore_neg
+#print axioms PleioBound.zero_heterogeneity_forces_v_zero
+#print axioms PleioBound.noise_indep_attained
+#print axioms PleioBound.ivw_shift_decomp
+#print axioms PleioBound.intercept_tolerance_min_slope
+#print axioms PleioBound.intercept_acceptance_min_slope
+#print axioms PleioBound.zero_inside_collapse_criterion
+#print axioms PleioBound.farkas_box_infeasibility
+#print axioms PleioBound.box_sphere_upper_bound
+#print axioms PleioBound.box_vertex_sandwich_gap
+#print axioms PleioBound.separable_sos_box_dual
+#print axioms PleioBound.separable_sos_dual_ge_sphere
+#print axioms PleioBound.mccormick_secant_box_dual
+#print axioms PleioBound.box_dual_inside_lower_bound
+#print axioms PleioBound.box_primal_nonreducible_to_egger_t
+#print axioms PleioBound.common_ratio_iff_zero_intercept
+#print axioms PleioBound.convex_hull_location_collapse
+#print axioms PleioBound.nonzero_intercept_counterexample

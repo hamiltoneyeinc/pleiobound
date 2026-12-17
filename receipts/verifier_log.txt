@@ -1,0 +1,302 @@
+=== INDEPENDENT CLEAN-ROOM VERIFIER: PLEIOBOUND (ALL 30 PAIRS + EXACT DUALS + MC) ===
+  [PASS] sha256(raps_bmi_ais.rda): got=cbae7439a0a11f73d3b5cdb0fc19e74ec9eff17b95f7d483adbb9f62678f44b6 expected=cbae7439a0a11f73d3b5cdb0fc19e74ec9eff17b95f7d483adbb9f62678f44b6
+  [PASS] sha256(raps_bmi_bmi.rda): got=6322d010d09bcefc07ca60b16d6e63b635a1a64acb3d928dae89244b96f5cae3 expected=6322d010d09bcefc07ca60b16d6e63b635a1a64acb3d928dae89244b96f5cae3
+  [PASS] sha256(raps_bmi_cad.rda): got=4b282f1aaf4236cd6981cd6d7e50dfd5a9248bbe948fec951fc73cb76b6e070c expected=4b282f1aaf4236cd6981cd6d7e50dfd5a9248bbe948fec951fc73cb76b6e070c
+  [PASS] sha256(raps_bmi_sbp.rda): got=96c0a5b6eab2692c1465dd1bbf921aa219d872c8ed7cdc3fd4003a65e7d70beb expected=96c0a5b6eab2692c1465dd1bbf921aa219d872c8ed7cdc3fd4003a65e7d70beb
+  [PASS] sha256(raps_cad_bmi.rda): got=165cc9b774eedba3e7ed1cadd0f08c009079730dad5dc1bd498131b9b9957d46 expected=165cc9b774eedba3e7ed1cadd0f08c009079730dad5dc1bd498131b9b9957d46
+  [PASS] sha256(raps_cad_cad.rda): got=d29b99f5a046638ad70f49b27bbe6d328b604292e554a89310c26c26f10d9173 expected=d29b99f5a046638ad70f49b27bbe6d328b604292e554a89310c26c26f10d9173
+  [PASS] sha256(raps_crp_cad.rda): got=d6c37af00bc56872347f96baca907607a11d34b4323205f53504a4b2179b5d88 expected=d6c37af00bc56872347f96baca907607a11d34b4323205f53504a4b2179b5d88
+  [PASS] sha256(raps_lipid_cad.rda): got=6e65c517b6c3ad8f1cc7630b55215ef9170317d8eae5e704ac67f484c5f56c14 expected=6e65c517b6c3ad8f1cc7630b55215ef9170317d8eae5e704ac67f484c5f56c14
+  [PASS] sha256(zuber_amd_example.rda): got=d43c10ebe8977edde0e030cd27054d99ddb2ec3a0ab67b5e99e99f60cc3ac60e expected=d43c10ebe8977edde0e030cd27054d99ddb2ec3a0ab67b5e99e99f60cc3ac60e
+  [PASS] sha256(mrmix_sumstats_std.rda): got=b43e0fbb8e5332738770f30e37a356841a8f1da8b747f4b012925d51714198b9 expected=b43e0fbb8e5332738770f30e37a356841a8f1da8b747f4b012925d51714198b9
+  [PASS] sha256(mrcml_T2D_FG.rda): got=b3580415091f76445c377dda6078c9a71e90f761cfd06b18785219760cf6d40f expected=b3580415091f76445c377dda6078c9a71e90f761cfd06b18785219760cf6d40f
+  [PASS] sha256(radial_data.RData): got=37766ee986b5c58a39e20f39d05c9d69e339f29f2a09ea3310187e14fe702974 expected=37766ee986b5c58a39e20f39d05c9d69e339f29f2a09ea3310187e14fe702974
+  [PASS] sha256(burgess_1Data.R): got=69a39ed6df94f55ff1e2f4f509851584ffcada9a1ef8e6299018c2b992d8d9b3 expected=69a39ed6df94f55ff1e2f4f509851584ffcada9a1ef8e6299018c2b992d8d9b3
+  [PASS] sha256(tsmr_bmi.csv): got=a3758bf6492a24ee8f98129137b5bb35bedeb4e6d71054dccdd30cf6216d1a45 expected=a3758bf6492a24ee8f98129137b5bb35bedeb4e6d71054dccdd30cf6216d1a45
+  [PASS] sha256(tsmr_cardiogram.txt): got=646cb0a0e4cba8f42a4eae3093d793533d3ce12d83d9867ae89dc87a5ea38ccb expected=646cb0a0e4cba8f42a4eae3093d793533d3ce12d83d9867ae89dc87a5ea38ccb
+  [PASS] n_datasets_total: got=30 expected=30
+  [PASS] BMI -> BMI (Self-Control).K: got=79 expected=79
+  [PASS] BMI -> BMI (Self-Control).z_ivw: got=41.892 expected=41.892
+  [PASS] BMI -> BMI (Self-Control).r_obs_ivw: got=0.7622 expected=0.7622
+  [PASS] BMI -> BMI (Self-Control).LCB95_FE: got=0.9082 expected=0.9082
+  [PASS] BMI -> BMI (Self-Control).LCB95_RE: got=0.9001 expected=0.9001
+  [PASS] BMI -> BMI (Self-Control).r_2D: got=0.9057 expected=0.9057
+  [PASS] BMI -> BMI (Self-Control).farkas_M_lb: got=10.065 expected=10.065
+  [PASS] CAD -> CAD (Self-Control).K: got=5 expected=5
+  [PASS] CAD -> CAD (Self-Control).z_ivw: got=4.824 expected=4.824
+  [PASS] CAD -> CAD (Self-Control).r_obs_ivw: got=0.4568 expected=0.4568
+  [PASS] CAD -> CAD (Self-Control).LCB95_FE: got=0.3073 expected=0.3073
+  [PASS] CAD -> CAD (Self-Control).LCB95_RE: got=0.0 expected=0.0
+  [PASS] CAD -> CAD (Self-Control).r_2D: got=0.0 expected=0.0
+  [PASS] CAD -> CAD (Self-Control).farkas_M_lb: got=6.592 expected=6.592
+  [PASS] BMI -> SBP.K: got=25 expected=25
+  [PASS] BMI -> SBP.z_ivw: got=2.423 expected=2.423
+  [PASS] BMI -> SBP.r_obs_ivw: got=0.129 expected=0.129
+  [PASS] BMI -> SBP.LCB95_FE: got=0.2088 expected=0.2088
+  [PASS] BMI -> SBP.LCB95_RE: got=0.0 expected=0.0
+  [PASS] BMI -> SBP.r_2D: got=0.124 expected=0.124
+  [PASS] BMI -> SBP.farkas_M_lb: got=1.1504 expected=1.1504
+  [PASS] BMI -> SBP.box2.sphere_ub: got=79.893 expected=79.893
+  [PASS] BMI -> SBP.box2.r_point_U: got=0.2472 expected=0.2472
+  [PASS] BMI -> SBP.box2.primal_le_dual: got=True expected=True
+  [PASS] BMI -> CAD.K: got=44 expected=44
+  [PASS] BMI -> CAD.z_ivw: got=2.411 expected=2.411
+  [PASS] BMI -> CAD.r_obs_ivw: got=0.1172 expected=0.1172
+  [PASS] BMI -> CAD.LCB95_FE: got=0.1827 expected=0.1827
+  [PASS] BMI -> CAD.LCB95_RE: got=0.0736 expected=0.0736
+  [PASS] BMI -> CAD.r_2D: got=0.1977 expected=0.1977
+  [PASS] BMI -> CAD.farkas_M_lb: got=0.7499 expected=0.7499
+  [PASS] BMI -> CAD.box2.sphere_ub: got=164.611 expected=164.611
+  [PASS] BMI -> CAD.box2.r_point_U: got=0.2397 expected=0.2397
+  [PASS] BMI -> CAD.box2.primal_le_dual: got=True expected=True
+  [PASS] BMI -> Ischemic Stroke.K: got=63 expected=63
+  [PASS] BMI -> Ischemic Stroke.z_ivw: got=1.983 expected=1.983
+  [PASS] BMI -> Ischemic Stroke.r_obs_ivw: got=0.0803 expected=0.0803
+  [PASS] BMI -> Ischemic Stroke.LCB95_FE: got=0.0 expected=0.0
+  [PASS] BMI -> Ischemic Stroke.LCB95_RE: got=0.0 expected=0.0
+  [PASS] BMI -> Ischemic Stroke.r_2D: got=0.0114 expected=0.0114
+  [PASS] BMI -> Ischemic Stroke.farkas_M_lb: got=0.4336 expected=0.4336
+  [PASS] BMI -> Ischemic Stroke.box2.sphere_ub: got=247.128 expected=247.128
+  [PASS] BMI -> Ischemic Stroke.box2.r_point_U: got=0.2 expected=0.2
+  [PASS] BMI -> Ischemic Stroke.box2.primal_le_dual: got=True expected=True
+  [PASS] CRP -> CAD (Null Drug).K: got=4 expected=4
+  [PASS] CRP -> CAD (Null Drug).z_ivw: got=-0.481 expected=-0.481
+  [PASS] CRP -> CAD (Null Drug).r_obs_ivw: got=0.0319 expected=0.0319
+  [PASS] CRP -> CAD (Null Drug).LCB95_FE: got=0.353 expected=0.353
+  [PASS] CRP -> CAD (Null Drug).LCB95_RE: got=0.0 expected=0.0
+  [PASS] CRP -> CAD (Null Drug).r_2D: got=0.0 expected=0.0
+  [PASS] CRP -> CAD (Null Drug).farkas_M_lb: got=1.1684 expected=1.1684
+  [PASS] CRP -> CAD (Null Drug).box2.sphere_ub: got=11.066 expected=11.066
+  [PASS] CRP -> CAD (Null Drug).box2.r_point_U: got=0.1736 expected=0.1736
+  [PASS] CRP -> CAD (Null Drug).box2.primal_le_dual: got=True expected=True
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).K: got=37 expected=37
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).z_ivw: got=8.995 expected=8.995
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).r_obs_ivw: got=0.4056 expected=0.4056
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).LCB95_FE: got=0.5958 expected=0.5958
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).LCB95_RE: got=0.4838 expected=0.4838
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).r_2D: got=0.5598 expected=0.5598
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).farkas_M_lb: got=3.9365 expected=3.9365
+  [PASS] LDL -> CAD (3-Sample UKBB).K: got=37 expected=37
+  [PASS] LDL -> CAD (3-Sample UKBB).z_ivw: got=9.015 expected=9.015
+  [PASS] LDL -> CAD (3-Sample UKBB).r_obs_ivw: got=0.4071 expected=0.4071
+  [PASS] LDL -> CAD (3-Sample UKBB).LCB95_FE: got=0.5653 expected=0.5653
+  [PASS] LDL -> CAD (3-Sample UKBB).LCB95_RE: got=0.4899 expected=0.4899
+  [PASS] LDL -> CAD (3-Sample UKBB).r_2D: got=0.5696 expected=0.5696
+  [PASS] LDL -> CAD (3-Sample UKBB).farkas_M_lb: got=2.9348 expected=2.9348
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).K: got=11 expected=11
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).z_ivw: got=1.95 expected=1.95
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).r_obs_ivw: got=0.158 expected=0.158
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).LCB95_FE: got=0.2267 expected=0.2267
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).LCB95_RE: got=0.0 expected=0.0
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).r_2D: got=0.0452 expected=0.0452
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).farkas_M_lb: got=1.7217 expected=1.7217
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).box2.sphere_ub: got=25.654 expected=25.654
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).box2.r_point_U: got=0.3828 expected=0.3828
+  [PASS] LDL -> CAD (Restricted, CARDIoGRAM).box2.primal_le_dual: got=True expected=True
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).K: got=43 expected=43
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).z_ivw: got=-2.418 expected=-2.418
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).r_obs_ivw: got=0.1362 expected=0.1362
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).LCB95_FE: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).LCB95_RE: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).r_2D: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).farkas_M_lb: got=1.3212 expected=1.3212
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).box2.sphere_ub: got=144.049 expected=144.049
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).box2.r_point_U: got=0.2833 expected=0.2833
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).box2.primal_le_dual: got=True expected=True
+  [PASS] HDL -> CAD (3-Sample UKBB).K: got=40 expected=40
+  [PASS] HDL -> CAD (3-Sample UKBB).z_ivw: got=-1.954 expected=-1.954
+  [PASS] HDL -> CAD (3-Sample UKBB).r_obs_ivw: got=0.1157 expected=0.1157
+  [PASS] HDL -> CAD (3-Sample UKBB).LCB95_FE: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample UKBB).LCB95_RE: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample UKBB).r_2D: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample UKBB).farkas_M_lb: got=1.1077 expected=1.1077
+  [PASS] HDL -> CAD (3-Sample UKBB).box2.sphere_ub: got=141.67 expected=141.67
+  [PASS] HDL -> CAD (3-Sample UKBB).box2.r_point_U: got=0.2355 expected=0.2355
+  [PASS] HDL -> CAD (3-Sample UKBB).box2.primal_le_dual: got=True expected=True
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).K: got=8 expected=8
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).z_ivw: got=-1.47 expected=-1.47
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).r_obs_ivw: got=0.0732 expected=0.0732
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).LCB95_FE: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).LCB95_RE: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).r_2D: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).farkas_M_lb: got=0.5739 expected=0.5739
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).box2.sphere_ub: got=29.838 expected=29.838
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).box2.r_point_U: got=0.1007 expected=0.1007
+  [PASS] HDL -> CAD (Restricted, CARDIoGRAM).box2.primal_le_dual: got=True expected=True
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).K: got=28 expected=28
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).z_ivw: got=3.341 expected=3.341
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).r_obs_ivw: got=0.2179 expected=0.2179
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).LCB95_FE: got=0.0 expected=0.0
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).LCB95_RE: got=0.0 expected=0.0
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).r_2D: got=0.0 expected=0.0
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).farkas_M_lb: got=1.731 expected=1.731
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).box2.sphere_ub: got=72.154 expected=72.154
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).box2.r_point_U: got=0.4402 expected=0.4402
+  [PASS] TG -> CAD (3-Sample CARDIoGRAM).box2.primal_le_dual: got=True expected=True
+  [PASS] TG -> CAD (3-Sample UKBB).K: got=27 expected=27
+  [PASS] TG -> CAD (3-Sample UKBB).z_ivw: got=3.43 expected=3.43
+  [PASS] TG -> CAD (3-Sample UKBB).r_obs_ivw: got=0.2252 expected=0.2252
+  [PASS] TG -> CAD (3-Sample UKBB).LCB95_FE: got=0.0 expected=0.0
+  [PASS] TG -> CAD (3-Sample UKBB).LCB95_RE: got=0.0 expected=0.0
+  [PASS] TG -> CAD (3-Sample UKBB).r_2D: got=0.0 expected=0.0
+  [PASS] TG -> CAD (3-Sample UKBB).farkas_M_lb: got=1.797 expected=1.797
+  [PASS] TG -> CAD (3-Sample UKBB).box2.sphere_ub: got=63.376 expected=63.376
+  [PASS] TG -> CAD (3-Sample UKBB).box2.r_point_U: got=0.4764 expected=0.4764
+  [PASS] TG -> CAD (3-Sample UKBB).box2.primal_le_dual: got=True expected=True
+  [PASS] Do28 LDL -> CHD.K: got=28 expected=28
+  [PASS] Do28 LDL -> CHD.z_ivw: got=5.35 expected=5.35
+  [PASS] Do28 LDL -> CHD.r_obs_ivw: got=0.3394 expected=0.3394
+  [PASS] Do28 LDL -> CHD.LCB95_FE: got=0.4883 expected=0.4883
+  [PASS] Do28 LDL -> CHD.LCB95_RE: got=0.3191 expected=0.3191
+  [PASS] Do28 LDL -> CHD.r_2D: got=0.4565 expected=0.4565
+  [PASS] Do28 LDL -> CHD.farkas_M_lb: got=2.787 expected=2.787
+  [PASS] Do28 HDL -> CHD (CETP).K: got=28 expected=28
+  [PASS] Do28 HDL -> CHD (CETP).z_ivw: got=-3.505 expected=-3.505
+  [PASS] Do28 HDL -> CHD (CETP).r_obs_ivw: got=0.2152 expected=0.2152
+  [PASS] Do28 HDL -> CHD (CETP).LCB95_FE: got=0.0 expected=0.0
+  [PASS] Do28 HDL -> CHD (CETP).LCB95_RE: got=0.0 expected=0.0
+  [PASS] Do28 HDL -> CHD (CETP).r_2D: got=0.0 expected=0.0
+  [PASS] Do28 HDL -> CHD (CETP).farkas_M_lb: got=1.948 expected=1.948
+  [PASS] Do28 HDL -> CHD (CETP).box2.sphere_ub: got=47.876 expected=47.876
+  [PASS] Do28 HDL -> CHD (CETP).box2.r_point_U: got=0.5696 expected=0.5696
+  [PASS] Do28 HDL -> CHD (CETP).box2.primal_le_dual: got=True expected=True
+  [PASS] Do28 TG -> CHD.K: got=28 expected=28
+  [PASS] Do28 TG -> CHD.z_ivw: got=5.686 expected=5.686
+  [PASS] Do28 TG -> CHD.r_obs_ivw: got=0.3264 expected=0.3264
+  [PASS] Do28 TG -> CHD.LCB95_FE: got=0.3488 expected=0.3488
+  [PASS] Do28 TG -> CHD.LCB95_RE: got=0.1526 expected=0.1526
+  [PASS] Do28 TG -> CHD.r_2D: got=0.2967 expected=0.2967
+  [PASS] Do28 TG -> CHD.farkas_M_lb: got=2.6522 expected=2.6522
+  [PASS] Calcium -> Fasting Glucose.K: got=6 expected=6
+  [PASS] Calcium -> Fasting Glucose.z_ivw: got=3.507 expected=3.507
+  [PASS] Calcium -> Fasting Glucose.r_obs_ivw: got=0.467 expected=0.467
+  [PASS] Calcium -> Fasting Glucose.LCB95_FE: got=0.0 expected=0.0
+  [PASS] Calcium -> Fasting Glucose.LCB95_RE: got=0.0 expected=0.0
+  [PASS] Calcium -> Fasting Glucose.r_2D: got=0.0 expected=0.0
+  [PASS] Calcium -> Fasting Glucose.farkas_M_lb: got=2.1702 expected=2.1702
+  [PASS] GLGC185 LDL -> CHD.K: got=82 expected=82
+  [PASS] GLGC185 LDL -> CHD.z_ivw: got=8.361 expected=8.361
+  [PASS] GLGC185 LDL -> CHD.r_obs_ivw: got=0.2619 expected=0.2619
+  [PASS] GLGC185 LDL -> CHD.LCB95_FE: got=0.4775 expected=0.4775
+  [PASS] GLGC185 LDL -> CHD.LCB95_RE: got=0.4057 expected=0.4057
+  [PASS] GLGC185 LDL -> CHD.r_2D: got=0.4659 expected=0.4659
+  [PASS] GLGC185 LDL -> CHD.farkas_M_lb: got=2.191 expected=2.191
+  [PASS] GLGC185 HDL -> CHD (CETP).K: got=95 expected=95
+  [PASS] GLGC185 HDL -> CHD (CETP).z_ivw: got=-3.533 expected=-3.533
+  [PASS] GLGC185 HDL -> CHD (CETP).r_obs_ivw: got=0.11 expected=0.11
+  [PASS] GLGC185 HDL -> CHD (CETP).LCB95_FE: got=0.0 expected=0.0
+  [PASS] GLGC185 HDL -> CHD (CETP).LCB95_RE: got=0.0 expected=0.0
+  [PASS] GLGC185 HDL -> CHD (CETP).r_2D: got=0.0 expected=0.0
+  [PASS] GLGC185 HDL -> CHD (CETP).farkas_M_lb: got=1.0031 expected=1.0031
+  [PASS] GLGC185 HDL -> CHD (CETP).box2.sphere_ub: got=341.296 expected=341.296
+  [PASS] GLGC185 HDL -> CHD (CETP).box2.r_point_U: got=0.2272 expected=0.2272
+  [PASS] GLGC185 HDL -> CHD (CETP).box2.primal_le_dual: got=True expected=True
+  [PASS] GLGC185 TG -> CHD.K: got=60 expected=60
+  [PASS] GLGC185 TG -> CHD.z_ivw: got=5.926 expected=5.926
+  [PASS] GLGC185 TG -> CHD.r_obs_ivw: got=0.2281 expected=0.2281
+  [PASS] GLGC185 TG -> CHD.LCB95_FE: got=0.2148 expected=0.2148
+  [PASS] GLGC185 TG -> CHD.LCB95_RE: got=0.0954 expected=0.0954
+  [PASS] GLGC185 TG -> CHD.r_2D: got=0.1925 expected=0.1925
+  [PASS] GLGC185 TG -> CHD.farkas_M_lb: got=1.9722 expected=1.9722
+  [PASS] GLGC185 TG -> CHD.box2.sphere_ub: got=148.855 expected=148.855
+  [PASS] GLGC185 TG -> CHD.box2.r_point_U: got=0.4356 expected=0.4356
+  [PASS] GLGC185 TG -> CHD.box2.primal_le_dual: got=True expected=True
+  [PASS] T2D -> Fasting Glucose.K: got=17 expected=17
+  [PASS] T2D -> Fasting Glucose.z_ivw: got=2.268 expected=2.268
+  [PASS] T2D -> Fasting Glucose.r_obs_ivw: got=0.1293 expected=0.1293
+  [PASS] T2D -> Fasting Glucose.LCB95_FE: got=0.1214 expected=0.1214
+  [PASS] T2D -> Fasting Glucose.LCB95_RE: got=0.0 expected=0.0
+  [PASS] T2D -> Fasting Glucose.r_2D: got=0.0 expected=0.0
+  [PASS] T2D -> Fasting Glucose.farkas_M_lb: got=3.5789 expected=3.5789
+  [PASS] AMD: HDL-C -> AMD.K: got=148 expected=148
+  [PASS] AMD: HDL-C -> AMD.z_ivw: got=2.348 expected=2.348
+  [PASS] AMD: HDL-C -> AMD.r_obs_ivw: got=0.0695 expected=0.0695
+  [PASS] AMD: HDL-C -> AMD.LCB95_FE: got=0.0 expected=0.0
+  [PASS] AMD: HDL-C -> AMD.LCB95_RE: got=0.0 expected=0.0
+  [PASS] AMD: HDL-C -> AMD.r_2D: got=0.0 expected=0.0
+  [PASS] AMD: HDL-C -> AMD.farkas_M_lb: got=0.4593 expected=0.4593
+  [PASS] AMD: HDL-C -> AMD.box2.sphere_ub: got=578.97 expected=578.97
+  [PASS] AMD: HDL-C -> AMD.box2.r_point_U: got=0.1557 expected=0.1557
+  [PASS] AMD: HDL-C -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: XL-HDL-C -> AMD.K: got=148 expected=148
+  [PASS] AMD: XL-HDL-C -> AMD.z_ivw: got=1.798 expected=1.798
+  [PASS] AMD: XL-HDL-C -> AMD.r_obs_ivw: got=0.0576 expected=0.0576
+  [PASS] AMD: XL-HDL-C -> AMD.LCB95_FE: got=0.0 expected=0.0
+  [PASS] AMD: XL-HDL-C -> AMD.LCB95_RE: got=0.0 expected=0.0
+  [PASS] AMD: XL-HDL-C -> AMD.r_2D: got=0.0 expected=0.0
+  [PASS] AMD: XL-HDL-C -> AMD.farkas_M_lb: got=0.4033 expected=0.4033
+  [PASS] AMD: XL-HDL-C -> AMD.box2.sphere_ub: got=584.241 expected=584.24
+  [PASS] AMD: XL-HDL-C -> AMD.box2.r_point_U: got=0.129 expected=0.129
+  [PASS] AMD: XL-HDL-C -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: ApoA1 -> AMD.K: got=148 expected=148
+  [PASS] AMD: ApoA1 -> AMD.z_ivw: got=0.66 expected=0.66
+  [PASS] AMD: ApoA1 -> AMD.r_obs_ivw: got=0.0198 expected=0.0198
+  [PASS] AMD: ApoA1 -> AMD.LCB95_FE: got=0.0 expected=0.0
+  [PASS] AMD: ApoA1 -> AMD.LCB95_RE: got=0.0 expected=0.0
+  [PASS] AMD: ApoA1 -> AMD.r_2D: got=0.0 expected=0.0
+  [PASS] AMD: ApoA1 -> AMD.farkas_M_lb: got=0.1324 expected=0.1324
+  [PASS] AMD: ApoA1 -> AMD.box2.sphere_ub: got=590.934 expected=590.934
+  [PASS] AMD: ApoA1 -> AMD.box2.r_point_U: got=0.0445 expected=0.0445
+  [PASS] AMD: ApoA1 -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: LDL-C -> AMD.K: got=148 expected=148
+  [PASS] AMD: LDL-C -> AMD.z_ivw: got=-1.868 expected=-1.868
+  [PASS] AMD: LDL-C -> AMD.r_obs_ivw: got=0.0518 expected=0.0518
+  [PASS] AMD: LDL-C -> AMD.LCB95_FE: got=0.0938 expected=0.0938
+  [PASS] AMD: LDL-C -> AMD.LCB95_RE: got=0.0184 expected=0.0184
+  [PASS] AMD: LDL-C -> AMD.r_2D: got=0.0934 expected=0.0934
+  [PASS] AMD: LDL-C -> AMD.farkas_M_lb: got=0.3561 expected=0.3561
+  [PASS] AMD: LDL-C -> AMD.box2.sphere_ub: got=583.641 expected=583.641
+  [PASS] AMD: LDL-C -> AMD.box2.r_point_U: got=0.1166 expected=0.1166
+  [PASS] AMD: LDL-C -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: ApoB -> AMD.K: got=148 expected=148
+  [PASS] AMD: ApoB -> AMD.z_ivw: got=-2.66 expected=-2.66
+  [PASS] AMD: ApoB -> AMD.r_obs_ivw: got=0.0717 expected=0.0717
+  [PASS] AMD: ApoB -> AMD.LCB95_FE: got=0.1242 expected=0.1242
+  [PASS] AMD: ApoB -> AMD.LCB95_RE: got=0.0503 expected=0.0503
+  [PASS] AMD: ApoB -> AMD.r_2D: got=0.1225 expected=0.1225
+  [PASS] AMD: ApoB -> AMD.farkas_M_lb: got=0.4762 expected=0.4762
+  [PASS] AMD: ApoB -> AMD.box2.sphere_ub: got=575.443 expected=575.443
+  [PASS] AMD: ApoB -> AMD.box2.r_point_U: got=0.1612 expected=0.1612
+  [PASS] AMD: ApoB -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: Alanine -> AMD.K: got=148 expected=148
+  [PASS] AMD: Alanine -> AMD.z_ivw: got=0.874 expected=0.874
+  [PASS] AMD: Alanine -> AMD.r_obs_ivw: got=0.0219 expected=0.0219
+  [PASS] AMD: Alanine -> AMD.LCB95_FE: got=0.0 expected=0.0
+  [PASS] AMD: Alanine -> AMD.LCB95_RE: got=0.0 expected=0.0
+  [PASS] AMD: Alanine -> AMD.r_2D: got=0.0 expected=0.0
+  [PASS] AMD: Alanine -> AMD.farkas_M_lb: got=0.1477 expected=0.1477
+  [PASS] AMD: Alanine -> AMD.box2.sphere_ub: got=590.136 expected=590.136
+  [PASS] AMD: Alanine -> AMD.box2.r_point_U: got=0.0492 expected=0.0492
+  [PASS] AMD: Alanine -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: Glutamine -> AMD.K: got=148 expected=148
+  [PASS] AMD: Glutamine -> AMD.z_ivw: got=-1.265 expected=-1.265
+  [PASS] AMD: Glutamine -> AMD.r_obs_ivw: got=0.0342 expected=0.0342
+  [PASS] AMD: Glutamine -> AMD.LCB95_FE: got=0.0 expected=0.0
+  [PASS] AMD: Glutamine -> AMD.LCB95_RE: got=0.0 expected=0.0
+  [PASS] AMD: Glutamine -> AMD.r_2D: got=0.0 expected=0.0
+  [PASS] AMD: Glutamine -> AMD.farkas_M_lb: got=0.2303 expected=0.2303
+  [PASS] AMD: Glutamine -> AMD.box2.sphere_ub: got=588.117 expected=588.117
+  [PASS] AMD: Glutamine -> AMD.box2.r_point_U: got=0.0768 expected=0.0768
+  [PASS] AMD: Glutamine -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] AMD: Creatinine -> AMD.K: got=148 expected=148
+  [PASS] AMD: Creatinine -> AMD.z_ivw: got=0.823 expected=0.823
+  [PASS] AMD: Creatinine -> AMD.r_obs_ivw: got=0.0204 expected=0.0204
+  [PASS] AMD: Creatinine -> AMD.LCB95_FE: got=0.0 expected=0.0
+  [PASS] AMD: Creatinine -> AMD.LCB95_RE: got=0.0 expected=0.0
+  [PASS] AMD: Creatinine -> AMD.r_2D: got=0.0 expected=0.0
+  [PASS] AMD: Creatinine -> AMD.farkas_M_lb: got=0.1427 expected=0.1427
+  [PASS] AMD: Creatinine -> AMD.box2.sphere_ub: got=590.347 expected=590.347
+  [PASS] AMD: Creatinine -> AMD.box2.r_point_U: got=0.046 expected=0.046
+  [PASS] AMD: Creatinine -> AMD.box2.primal_le_dual: got=True expected=True
+  [PASS] n_feasible_m2: got=21 expected=21
+  [PASS] k3_witness.sphere_4.75: got=4.75 expected=4.75
+  [PASS] k3_witness.obbt_secant_0.375: got=0.375 expected=0.375
+  [PASS] k3_witness.primal_0.375: got=0.375 expected=0.375
+  [PASS] mc.n_total_cells: got=27 expected=27
+  [PASS] mc.n_defined_cells: got=24 expected=24
+  [PASS] mc.min_joint_pivot_within_mc_se_of_0.9506: got=True expected=True
+  [PASS] mc.min_exact_lcb_ge_0.97: got=True expected=True
+  [PASS] mc.noise_indep_max_err_lt_0.005: got=True expected=True
+  [PASS] mc_independent_spotcheck_exact_lcb_ge_0.97: got=True expected=True
+
+TOTAL CHECKS: 299 | TOTAL DISCREPANCIES: 0

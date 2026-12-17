@@ -1,0 +1,27 @@
+{
+  "title": "Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "description": "Formal Lean 4.33.1 library (29 kernel-checked deterministic geometric, Farkas, dual-collapse, vertex-sandwich, OBBT-McCormick secant, non-reducibility, and multi-estimator theorems; standard axioms only; leanchecker exit 0), exact rational dual verifier, reconciled 2.7M-replicate finite-sample Monte Carlo calibration (exact LCB coverage >= 97.48% across all 24 defined cells; joint pivot coverage >= 95.00% across all 27 cells; random-effects t-pivot stress tests), standalone pleiobound CLI, and an independent 299-check verifier (0 discrepancies) across 30 real published GWAS pairs spanning cardiometabolic drug targets and ophthalmology age-related macular degeneration (AMD).",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher",
+      "orcid": "0009-0007-5367-8615",
+      "affiliation": "Independent Clinical Researcher"
+    }
+  ],
+  "keywords": [
+    "Mendelian Randomization",
+    "Horizontal Pleiotropy",
+    "InSIDE Assumption",
+    "Sensitivity Analysis",
+    "Nonconvex Duality",
+    "Formal Verification",
+    "Lean 4",
+    "Age-Related Macular Degeneration",
+    "Genetic Epidemiology"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

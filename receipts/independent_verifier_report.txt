@@ -1,0 +1,47 @@
+=== INDEPENDENT CLEAN-ROOM VERIFIER: PLEIOBOUND ===
+  [PASS] sha256(raps_bmi_ais.rda): got=cbae7439a0a11f73d3b5cdb0fc19e74ec9eff17b95f7d483adbb9f62678f44b6 expected=cbae7439a0a11f73d3b5cdb0fc19e74ec9eff17b95f7d483adbb9f62678f44b6
+  [PASS] sha256(raps_bmi_bmi.rda): got=6322d010d09bcefc07ca60b16d6e63b635a1a64acb3d928dae89244b96f5cae3 expected=6322d010d09bcefc07ca60b16d6e63b635a1a64acb3d928dae89244b96f5cae3
+  [PASS] sha256(raps_bmi_cad.rda): got=4b282f1aaf4236cd6981cd6d7e50dfd5a9248bbe948fec951fc73cb76b6e070c expected=4b282f1aaf4236cd6981cd6d7e50dfd5a9248bbe948fec951fc73cb76b6e070c
+  [PASS] sha256(raps_bmi_sbp.rda): got=96c0a5b6eab2692c1465dd1bbf921aa219d872c8ed7cdc3fd4003a65e7d70beb expected=96c0a5b6eab2692c1465dd1bbf921aa219d872c8ed7cdc3fd4003a65e7d70beb
+  [PASS] sha256(raps_cad_bmi.rda): got=165cc9b774eedba3e7ed1cadd0f08c009079730dad5dc1bd498131b9b9957d46 expected=165cc9b774eedba3e7ed1cadd0f08c009079730dad5dc1bd498131b9b9957d46
+  [PASS] sha256(raps_cad_cad.rda): got=d29b99f5a046638ad70f49b27bbe6d328b604292e554a89310c26c26f10d9173 expected=d29b99f5a046638ad70f49b27bbe6d328b604292e554a89310c26c26f10d9173
+  [PASS] sha256(raps_crp_cad.rda): got=d6c37af00bc56872347f96baca907607a11d34b4323205f53504a4b2179b5d88 expected=d6c37af00bc56872347f96baca907607a11d34b4323205f53504a4b2179b5d88
+  [PASS] sha256(raps_lipid_cad.rda): got=6e65c517b6c3ad8f1cc7630b55215ef9170317d8eae5e704ac67f484c5f56c14 expected=6e65c517b6c3ad8f1cc7630b55215ef9170317d8eae5e704ac67f484c5f56c14
+  [PASS] sha256(zuber_amd_example.rda): got=d43c10ebe8977edde0e030cd27054d99ddb2ec3a0ab67b5e99e99f60cc3ac60e expected=d43c10ebe8977edde0e030cd27054d99ddb2ec3a0ab67b5e99e99f60cc3ac60e
+  [PASS] sha256(mrmix_sumstats_std.rda): got=b43e0fbb8e5332738770f30e37a356841a8f1da8b747f4b012925d51714198b9 expected=b43e0fbb8e5332738770f30e37a356841a8f1da8b747f4b012925d51714198b9
+  [PASS] sha256(mrcml_T2D_FG.rda): got=b3580415091f76445c377dda6078c9a71e90f761cfd06b18785219760cf6d40f expected=b3580415091f76445c377dda6078c9a71e90f761cfd06b18785219760cf6d40f
+  [PASS] sha256(radial_data.RData): got=37766ee986b5c58a39e20f39d05c9d69e339f29f2a09ea3310187e14fe702974 expected=37766ee986b5c58a39e20f39d05c9d69e339f29f2a09ea3310187e14fe702974
+  [PASS] sha256(burgess_1Data.R): got=69a39ed6df94f55ff1e2f4f509851584ffcada9a1ef8e6299018c2b992d8d9b3 expected=69a39ed6df94f55ff1e2f4f509851584ffcada9a1ef8e6299018c2b992d8d9b3
+  [PASS] sha256(tsmr_bmi.csv): got=a3758bf6492a24ee8f98129137b5bb35bedeb4e6d71054dccdd30cf6216d1a45 expected=a3758bf6492a24ee8f98129137b5bb35bedeb4e6d71054dccdd30cf6216d1a45
+  [PASS] sha256(tsmr_cardiogram.txt): got=646cb0a0e4cba8f42a4eae3093d793533d3ce12d83d9867ae89dc87a5ea38ccb expected=646cb0a0e4cba8f42a4eae3093d793533d3ce12d83d9867ae89dc87a5ea38ccb
+  [PASS] Do28 LDL -> CHD.K: got=28 expected=28
+  [PASS] Do28 LDL -> CHD.Q_E: got=97.398 expected=97.398
+  [PASS] Do28 LDL -> CHD.U_lam_975: got=112.483 expected=112.483
+  [PASS] Do28 LDL -> CHD.rho_bio_lcb_95: got=0.4883 expected=0.4883
+  [PASS] Do28 LDL -> CHD.r_2d_frontier: got=0.4565 expected=0.4565
+  [PASS] Do28 LDL -> CHD.farkas_exact_lb: got=2.787 expected=2.787
+  [PASS] Do28 HDL -> CHD (CETP).K: got=28 expected=28
+  [PASS] Do28 HDL -> CHD (CETP).Q_E: got=118.36 expected=118.36
+  [PASS] Do28 HDL -> CHD (CETP).U_lam_975: got=137.635 expected=137.635
+  [PASS] Do28 HDL -> CHD (CETP).rho_bio_lcb_95: got=0.0 expected=0.0
+  [PASS] Do28 HDL -> CHD (CETP).r_2d_frontier: got=0.0 expected=0.0
+  [PASS] Do28 HDL -> CHD (CETP).farkas_exact_lb: got=1.948 expected=1.948
+  [PASS] Calcium -> Fasting Glucose.K: got=6 expected=6
+  [PASS] Calcium -> Fasting Glucose.Q_E: got=1.995 expected=1.995
+  [PASS] Calcium -> Fasting Glucose.U_lam_975: got=6.505 expected=6.505
+  [PASS] Calcium -> Fasting Glucose.rho_bio_lcb_95: got=0.0 expected=0.0
+  [PASS] Calcium -> Fasting Glucose.r_2d_frontier: got=0.0 expected=0.0
+  [PASS] Calcium -> Fasting Glucose.farkas_exact_lb: got=2.1702 expected=2.1702
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).K: got=37 expected=37
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).rho_bio_lcb_95: got=0.5958 expected=0.5958
+  [PASS] LDL -> CAD (3-Sample CARDIoGRAM).r_2d_frontier: got=0.5598 expected=0.5598
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).K: got=43 expected=43
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).rho_bio_lcb_95: got=0.0 expected=0.0
+  [PASS] HDL -> CAD (3-Sample CARDIoGRAM).r_2d_frontier: got=0.0 expected=0.0
+  [PASS] AMD HDL-C.K: got=148 expected=148
+  [PASS] AMD HDL-C.rho_bio_lcb_95: got=0.0 expected=0.0
+  [PASS] AMD HDL-C.r_2d_frontier: got=0.0 expected=0.0
+  [PASS] mc_all_27_regimes_coverage_ge_0.95: got=True expected=True
+  [PASS] mc_noise_indep_max_abs_err_lt_0.01: got=True expected=True
+
+TOTAL DISCREPANCIES: 0
